@@ -1,4 +1,4 @@
-package com.myname.mymodid;
+package net.blossom.ivdrip;
 
 import java.io.File;
 
