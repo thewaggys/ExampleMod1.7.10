@@ -16,7 +16,7 @@ public class IvDrip {
     public static final String MODID = "ivdrip";
     public static final Logger LOG = LogManager.getLogger(MODID);
 
-    @SidedProxy(clientSide = "com.myname.mymodid.ClientProxy", serverSide = "com.myname.mymodid.CommonProxy")
+    @SidedProxy(clientSide = "net.blossom.ivdrip.ClientProxy", serverSide = "net.blossom.ivdrip.CommonProxy")
     public static CommonProxy proxy;
 
     @Mod.EventHandler

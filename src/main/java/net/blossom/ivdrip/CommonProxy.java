@@ -1,5 +1,7 @@
 package net.blossom.ivdrip;
 
+import net.blossom.ivdrip.Items.ItemList;
+
 import cpw.mods.fml.common.event.FMLInitializationEvent;
 import cpw.mods.fml.common.event.FMLPostInitializationEvent;
 import cpw.mods.fml.common.event.FMLPreInitializationEvent;
@@ -13,11 +15,13 @@ public class CommonProxy {
         Config.synchronizeConfiguration(event.getSuggestedConfigurationFile());
 
         IvDrip.LOG.info(Config.greeting);
-        IvDrip.LOG.info("I am MyMod at version " + Tags.VERSION);
+        IvDrip.LOG.info("I am IvDrip at version " + Tags.VERSION);
     }
 
     // load "Do your mod setup. Build whatever data structures you care about. Register recipes." (Remove if not needed)
-    public void init(FMLInitializationEvent event) {}
+    public void init(FMLInitializationEvent event) {
+        ItemList.registerItems();
+    }
 
     // postInit "Handle interaction with other mods, complete your setup based on this." (Remove if not needed)
     public void postInit(FMLPostInitializationEvent event) {}
